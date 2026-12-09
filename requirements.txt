@@ -1,0 +1,24 @@
+# ============================================================================
+# GameArtPipe 依赖清单
+# 基础必装 —— 缺任意一项，Streamlit 页面无法启动
+# ============================================================================
+streamlit>=1.30
+streamlit-image-comparison>=0.0.4
+pillow>=10.0
+numpy>=1.24
+opencv-python-headless>=4.8
+scipy>=1.10
+scikit-image>=0.22
+pyoxipng>=9.0
+rectpack>=0.2
+
+# ============================================================================
+# 高阶可选 —— 缺失时页面照常启动，仅对应功能显示安装提示
+# ============================================================================
+# AI 智能抠图（仅商用模型：birefnet-general / isnet-anime）
+# rembg>=2.0
+# onnxruntime>=1.16
+
+# 动漫超分使用独立可执行文件，不走 pip：
+#   https://github.com/xinntao/Real-ESRGAN/releases
+#   下载 realesrgan-ncnn-vulkan 后设置环境变量 GAMEARTPIPE_REALESRGAN 指向 exe

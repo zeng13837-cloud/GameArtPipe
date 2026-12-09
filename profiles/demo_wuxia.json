@@ -1,0 +1,47 @@
+{
+  "project_name": "示例项目 · 水墨武侠",
+  "_note": "这是【虚构示例】配置，仅用于演示 GameArtPipe 的配置驱动用法。复制后改名即可用于自己的游戏。所有数值均为演示用占位值，与任何真实项目无关。",
+  "screen": {
+    "design": { "width": 1080, "height": 1920 },
+    "runtime": { "width": 390, "height": 844, "scale_mode": "DESIGN_SHORT_SIDE(390)", "min_height": 620 },
+    "layout": "diagonal_bl_tr",
+    "fill_mode": "extend"
+  },
+  "zones": {
+    "top_ui": 0.10,
+    "stage": 0.46,
+    "interact": 0.08,
+    "hand": 0.36,
+    "_note": "布局分区（顶栏/舞台/交互带/手牌）。背景生成与真机沙盒共用此份比例，避免两处漂移。"
+  },
+  "background": {
+    "scene_top": 0.12,
+    "scene_bottom": 0.38,
+    "_note": "背景实景区上下留白，占设计画布比例。按自己游戏的 UI 布局反推。"
+  },
+  "tokens": {
+    "paper_bg": "#F5F0E4",
+    "ink_dark": "#141210",
+    "atk_red": "#B33A28",
+    "def_blue": "#33587A",
+    "mech_gold": "#C9962C",
+    "ghost_cyan": "#4E9A7E"
+  },
+  "presets": {
+    "T1_char": { "size": [512, 512], "anchor": "bottom_center", "bottom_pad": 32, "export_dir": "sprites/characters", "prefixes": ["char_", "boss_"] },
+    "T2_elite": { "size": [512, 512], "anchor": "bottom_center", "bottom_pad": 32, "export_dir": "sprites/elites", "prefixes": ["elite_"] },
+    "T3_mob": { "size": [384, 384], "anchor": "bottom_center", "bottom_pad": 24, "export_dir": "sprites/mobs", "prefixes": ["mob_"] },
+    "card_frame": { "size": [360, 520], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/cards", "prefixes": ["card_frame_", "tag_"] },
+    "card_art": { "size": [312, 220], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/cards", "prefixes": ["art_"] },
+    "icon": { "size": [128, 128], "anchor": "center", "bottom_pad": 0, "export_dir": "icon", "prefixes": ["icon_", "equip_"] },
+    "vfx": { "size": [256, 256], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/vfx", "prefixes": ["vfx_"] },
+    "bg_battle": { "size": [1080, 1920], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/bg", "prefixes": ["bg_ch"] },
+    "bg_ui": { "size": [1080, 1920], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/bg", "prefixes": ["bg_ui_"] }
+  },
+  "style_lock": {
+    "ink_outline_color": "#1C1A17",
+    "ink_outline_px": 4,
+    "silhouette_scale": 0.15,
+    "gif_fps": 4
+  }
+}

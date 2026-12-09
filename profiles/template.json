@@ -1,0 +1,52 @@
+{
+  "project_name": "新游戏（请改名）",
+  "screen": {
+    "design": { "width": 1080, "height": 1920 },
+    "runtime": { "width": 1080, "height": 1920, "scale_mode": "DESIGN_SHORT_SIDE(390)", "min_height": 620 },
+    "layout": "diagonal_bl_tr",
+    "fill_mode": "extend"
+  },
+  "zones": {
+    "top_ui": 0.10,
+    "stage": 0.46,
+    "interact": 0.08,
+    "hand": 0.36,
+    "_note": "布局分区（顶栏/舞台/交互带/手牌）。背景生成与真机沙盒共用此份比例，避免两处漂移。按你的游戏实际改。"
+  },
+  "background": {
+    "scene_top": 0.12,
+    "scene_bottom": 0.38,
+    "_note": "背景实景区上下留白，占设计画布比例。按你的游戏实际改。"
+  },
+  "tokens": {
+    "paper_bg": "#F4EFE6",
+    "ink_dark": "#1C1A17",
+    "atk_red": "#C83E2B",
+    "def_blue": "#2E6B8A",
+    "mech_gold": "#D99B26",
+    "ghost_cyan": "#3B9C88"
+  },
+  "presets": {
+    "T1_char": { "size": [512, 512], "anchor": "bottom_center", "bottom_pad": 32, "export_dir": "monsters/sprites", "prefixes": ["char_", "boss_"] },
+    "T2_elite": { "size": [512, 512], "anchor": "bottom_center", "bottom_pad": 32, "export_dir": "monsters/sprites", "prefixes": ["mon_"] },
+    "T3_mob": { "size": [384, 384], "anchor": "bottom_center", "bottom_pad": 24, "export_dir": "monsters/sprites", "prefixes": ["mon_"] },
+    "card_frame": { "size": [360, 520], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/cards", "prefixes": ["card_frame_", "tag_"] },
+    "card_art": { "size": [312, 220], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/cards", "prefixes": ["art_"] },
+    "icon": { "size": [128, 128], "anchor": "center", "bottom_pad": 0, "export_dir": "icon", "prefixes": ["icon_", "equip_"] },
+    "vfx": { "size": [256, 256], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/vfx", "prefixes": ["vfx_"] },
+    "bg_battle": { "size": [1080, 1920], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/bg", "prefixes": ["bg_ch"] },
+    "bg_ui": { "size": [1080, 1920], "anchor": "center", "bottom_pad": 0, "export_dir": "ui/bg", "prefixes": ["bg_ui_"] }
+  },
+  "style_lock": {
+    "ink_outline_color": "#1C1A17",
+    "ink_outline_px": 4,
+    "silhouette_scale": 0.15,
+    "gif_fps": 4
+  },
+  "_readme": {
+    "说明": "复制本文件改名后放到 profiles/，即可新增一个游戏配置。",
+    "必改字段": ["project_name", "screen.design", "screen.runtime", "presets 各预设的 size/prefixes/export_dir", "tokens"],
+    "命名纪律": "文件名 = profile 名 = 游戏标识；文件名与文内 project_name 保持一致。",
+    "版权": "字体用 SIL OFL（霞鹜文楷/思源宋体/江西拙楷）；抠图模型仅 birefnet-general / isnet-anime。"
+  }
+}

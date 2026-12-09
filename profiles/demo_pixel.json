@@ -1,0 +1,44 @@
+{
+  "project_name": "示例项目 · 像素地牢",
+  "_note": "这是【虚构示例】配置，演示像素风项目的写法。与 demo_wuxia.json 的差异：像素资源必须最近邻整数倍缩放、禁止走动漫超分、命名带世界前缀。所有数值均为演示用占位值。",
+  "screen": {
+    "design": { "width": 390, "height": 844 },
+    "runtime": { "width": 390, "height": 844, "scale_mode": "DESIGN_SHORT_SIDE(390)", "min_height": 620 },
+    "layout": "vertical_bands",
+    "fill_mode": "fit"
+  },
+  "zones": {
+    "top_ui": 0.0,
+    "stage": 0.0,
+    "interact": 0.0,
+    "hand": 0.0,
+    "_note": "像素项目常按绝对像素预算排布而非百分比，故此四项留 0，由程序侧自行布局。"
+  },
+  "background": {
+    "scene_top": 0.0,
+    "scene_bottom": 0.0,
+    "_note": "像素战斗底图多为纯色或低细节，不适用水墨留白规则。"
+  },
+  "tokens": {
+    "background": "#14110F",
+    "surface": "#2A2320",
+    "primary": "#E88B3A",
+    "gold": "#D9B65C",
+    "text": "#EDE6DE"
+  },
+  "presets": {
+    "mob_1x": { "size": [32, 32], "anchor": "bottom_center", "bottom_pad": 0, "export_dir": "sprites/mobs", "prefixes": ["mob_"] },
+    "mob_4x": { "size": [128, 128], "anchor": "bottom_center", "bottom_pad": 0, "export_dir": "sprites/mobs", "prefixes": ["mob_"] },
+    "mob_6x": { "size": [192, 192], "anchor": "bottom_center", "bottom_pad": 0, "export_dir": "sprites/mobs", "prefixes": ["mob_"] },
+    "mob_8x": { "size": [256, 256], "anchor": "bottom_center", "bottom_pad": 0, "export_dir": "sprites/mobs", "prefixes": ["mob_"] },
+    "icon": { "size": [128, 128], "anchor": "center", "bottom_pad": 0, "export_dir": "icon", "prefixes": ["icon_", "equip_"] }
+  },
+  "style_lock": {
+    "ink_outline_color": "#14110F",
+    "ink_outline_px": 0,
+    "silhouette_scale": 0.15,
+    "gif_fps": 12,
+    "nearest_neighbor": true,
+    "_note": "nearest_neighbor=true 时工作台自动跳过动漫超分（会糊掉像素边缘），改用最近邻整数倍缩放。"
+  }
+}
